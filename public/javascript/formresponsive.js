@@ -1,9 +1,7 @@
-
-const inputTag = document.querySelectorAll("input");
-const textAreaTag = document.querySelector("textarea");
-
 // funzione per gestire responsività form
 function handleFormAttribute() {
+  const inputTag = document.querySelectorAll("input");
+  const textAreaTag = document.querySelector("textarea");
 
     if (window.innerWidth <= 600) {
         inputTag[0].setAttribute("placeholder", "Nome");

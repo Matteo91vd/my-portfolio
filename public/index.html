@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Matteo's Portfolio</title>
-    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="./css/index.css">
 </head>
 <body>
     <nav id="navbar">
@@ -33,17 +33,17 @@
         </div>
         <div class="icon-container">
             <div class="icon">
-                <img src="../../assets/icon/icons8-per-saperne-di-più-100.png" alt="icon-learning">
+                <img src="./assets/icon/icons8-per-saperne-di-più-100.png" alt="icon-learning">
                 <h3>Formazione costante</h3>
                 <p>Seguo corsi di formazione tutti i giorni, principalmente sulla piattaforma Udemy, affinando le mie conoscenze e imparando nuove tecnologie</p>
             </div>
             <div class="icon">
-                <img src="../../assets/icon/icons8-sfondo-conferenza-selezionato-100.png" alt="icon-team">
+                <img src="./assets/icon/icons8-sfondo-conferenza-selezionato-100.png" alt="icon-team">
                 <h3>Lavoro di Squadra</h3>
                 <p>Capacità di lavorare in team e di sviluppare progetti in solitudine, mi adatto a molteplici situazioni lavorative con capacità di problem solving</p>
             </div>
             <div class="icon">
-                <img src="../../assets/icon/icons8-codifica-portatile-100.png" alt="icon-code">
+                <img src="./assets/icon/icons8-codifica-portatile-100.png" alt="icon-code"> 
                 <h3>Pratica Costante</h3>
                 <p>Sviluppo e codifico progetti giornalmente, per migliorare la qualità e la pulizia del codice, usando sempre sfruttando e imparando le best practice </p>
             </div>
@@ -107,7 +107,7 @@
             <div class="project-container">
                 <div class="site-slide">
                     <div class="site-preview">
-                        <img src="../../assets/image/1000x0-sito-vetrina.jpg" alt="Alpha7-vetrina">
+                        <img src="./assets/image/1000x0-sito-vetrina.jpg" alt="Alpha7-vetrina">
                     </div>
                     <div class="site-title">
                         <h4><a href="">Alpha7 Fitness</a></h4>
@@ -191,17 +191,17 @@
             <h2>Contacts</h2>
         </div>
         
-            <form action="">
+            <form action="/" method="POST">
                 <div class="label-container">
                     <label for="name">Nome</label>
                     <label for="email">Email</label>
                     <label for="message">Messaggio</label>
                 </div>
                 <div class="input-container">
-                    <input type="text" id="name">
-                    <input type="email" id="email">
-                    <textarea id="message" cols="50" rows="10"></textarea>
-                    <button class="button-form">Invia</button>
+                    <input type="text" id="name" name="nome" required>
+                    <input type="email" id="email" name="email" required>
+                    <textarea id="message" cols="50" rows="10" name="messaggio" required></textarea>
+                    <button class="button-form" type="submit">Invia</button>
                 </div>
             </form>
         
@@ -236,9 +236,9 @@
             </a>
         </div>
     </footer>
-    <script src="../javascript/darktheme.js"></script>
-    <script src="../javascript/navbar.js"></script>
-    <script src="../javascript/projectslider.js"></script>
-    <script src="../javascript/formresponsive.js"></script>
+    <script src="./javascript/darktheme.js"></script>
+    <script src="./javascript/navbar.js"></script>
+    <script src="./javascript/projectslider.js"></script>
+    <script src="./javascript/formresponsive.js"></script>
 </body>
 </html>
