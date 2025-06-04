@@ -419,6 +419,16 @@ button.button-form:hover {
     background-color: rgba(28, 99, 141, 0.9);
 }
 
+span.message-form-ok {
+    display: none;
+    color: green;
+}
+
+span.message-form-error {
+    display: none;
+    color: red;
+}
+
 div.contacts-container {
     box-sizing: border-box;
     width: 50%;

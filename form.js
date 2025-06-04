@@ -5,7 +5,7 @@ require("dotenv").config();
 const { createEmailTemplate, createConfirmationTemplate } = require("./templateEmail");
 
 // Configurazione Nodemailer
-const transporter = nodemailer.createTransporter({
+const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
         user: process.env.EMAIL_USER,

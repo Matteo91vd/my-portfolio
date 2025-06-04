@@ -13,11 +13,11 @@ app.use(express.urlencoded({ extended: true }));
 // Route 
 app.route("/")
 // chiamata get per visualizzare portafoglio
-.get("/", (req, res) => {
+.get( (req, res) => {
     res.sendFile(path.join(__dirname, "public", "index.html"));
 })
 // chiamata post per gestione form
-.post("/", async (req, res) => {
+.post( async (req, res) => {
      try {
             const result = await handleContactForm(req.body);
             
