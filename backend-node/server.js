@@ -3,21 +3,21 @@ const path = require("path");
 const {handleContactForm} = require("./form");
 const app = express();
 
-// Servire file statici dalla cartella public
-app.use(express.static(path.join(__dirname, "public")));
+// Servire file statici dalla cartella frontend
+app.use(express.static(path.join(__dirname, "..", "frontend")));
 
 //middleware per richiesta post
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Route 
-app.route("/")
+// app.route("/")
 // chiamata get per visualizzare portafoglio
-.get( (req, res) => {
-    res.sendFile(path.join(__dirname, "public", "index.html"));
+app.get( "/", (req, res) => {
+    res.sendFile(path.join(__dirname, "..", "frontend", "index.html"));
 })
 // chiamata post per gestione form
-.post( async (req, res) => {
+app.post( "/api/v1/contact", async (req, res) => {
      try {
             const result = await handleContactForm(req.body);
             
