@@ -7,6 +7,7 @@ body {
 }
 
 nav {
+    position: fixed;
     display: flex;
     height: 100px;
     width: 100%;
@@ -15,9 +16,14 @@ nav {
 }
 
 div#logo {
-    width: 30%;
+    width: 25%;
     box-sizing: border-box;
     padding-left: 60px;
+}
+
+div#logo > img {
+    width: 100%;
+    height: 100%;
 }
 
 div#button-responsive {
@@ -97,7 +103,7 @@ h1.animation {
     white-space: nowrap;
     overflow: hidden;
     border-right: 3px solid rgb(0, 128, 255);
-    max-width: 432px;
+    max-width: 448px;
     animation: write 8s steps(40, end) infinite,
                blink 0.75s step-end infinite;
 }
@@ -620,7 +626,7 @@ div.contacts-icon > span {
     }
 
     h1#animation {
-        max-width: 303px;
+        max-width: 320px;
      
 }
 
