@@ -13,6 +13,7 @@ const inputTag = document.querySelectorAll("input"); // tag button è già un ar
 const buttonTag = document.querySelectorAll("button"); // tag button è già un array e non è inserito in tagArray
 const labelTag = document.querySelectorAll("label"); // tag label è già un array e non è inserito in tagArray
 const spanTag = document.querySelectorAll("span"); // tag span è già un array e non è inserito in tagArray
+const divTag = document.querySelector("div.letter"); 
 
 //raggruppamento singoli tag in un array
 const tagArray = [bodyTag, ulTag, headerTag, sectionTag, asideTag, mainTag, footerTag, textAreaTag];
@@ -39,6 +40,7 @@ function handleTheme() {
         contactsIcon[1].setAttribute("src", "https://img.icons8.com/?size=100&id=9659&format=png&color=FFFFFF");
         contactsIcon[2].setAttribute("src", "https://img.icons8.com/?size=100&id=106562&format=png&color=FFFFFF");
         contactsIcon[3].setAttribute("src", "https://img.icons8.com/?size=100&id=98960&format=png&color=FFFFFF");
+        divTag.setAttribute("id", "dark");
     }
 
     else {
@@ -47,6 +49,7 @@ function handleTheme() {
         contactsIcon[1].setAttribute("src", "https://img.icons8.com/?size=100&id=9659&format=png&color=000000");
         contactsIcon[2].setAttribute("src", "https://img.icons8.com/?size=100&id=62856&format=png&color=000000");
         contactsIcon[3].setAttribute("src", "https://img.icons8.com/?size=100&id=98960&format=png&color=000000");
+        divTag.removeAttribute("id");
     }
 };
 

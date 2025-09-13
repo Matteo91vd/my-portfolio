@@ -7,7 +7,6 @@ body {
 }
 
 nav {
-    position: fixed;
     display: flex;
     height: 100px;
     width: 100%;
@@ -18,12 +17,18 @@ nav {
 div#logo {
     width: 25%;
     box-sizing: border-box;
-    padding-left: 60px;
+    padding-left: 20px;
+    min-width: 200px;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 div#logo > img {
     width: 100%;
     height: 100%;
+    min-height: 50px;
 }
 
 div#button-responsive {
@@ -35,37 +40,47 @@ div#button-responsive {
 ul {
     list-style: none;
     font-size: 20px;
-   text-align: center;
+    text-align: center;
     display: flex;
     align-items: center;
     justify-content: center;
     width: 70%;
     height: 100%;
+    gap: 10px;
 }
 
 ul>li {
     width: 100%;
-    padding: 10px;
-    
-} 
-
-
-ul>li:hover:not(:last-child) {
-    background-color: rgb(0, 128, 255);
-    border-radius: 10px;
+    height: 50%;
+    color: grey;
+    cursor: pointer;
+    font-weight: bold;
+    box-sizing: border-box;
 } 
 
 ul>li>a {
     font-weight: bold;
     text-decoration: none;
+    text-decoration: none;
     color: grey;
-
+    min-width: 100%;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-ul>li:hover a {
+ul>li>a:hover, ul>li:hover:not(:last-child) {
+    background-color: rgb(0, 128, 255);
+    border-radius: 10px;
     color:white;
 } 
 
+ul>li:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 img#button-theme {
     cursor: pointer;
@@ -82,11 +97,18 @@ header.profile {
 }
     
 div#foto {
-    height: 300px;
-    width: 300px;
+    height: 360px;
+    width: 330px;
     border-radius: 50%;
-    background-color: black;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
     margin-bottom: 5%;
+    overflow: hidden;
+    
+}
+
+div#foto > img {
+    width: 100%;
+    height: 100%;
 }
 
 h1.name {
@@ -271,6 +293,7 @@ main#projects > h2 {
     align-items: center;
     gap: 20px;
     min-height: 380px;
+    /* max-height: 380px; */
     width: 100%;
     flex-shrink: 0;
     overflow: hidden;
@@ -280,6 +303,7 @@ main#projects > h2 {
     display: flex;
     transition: transform 0.5s ease;
     min-width: calc(33.33% - 20px);
+    /* width: calc(33.33% - 20px); */
     min-height: 350px;
     height: 360px; 
     display: flex;
@@ -316,12 +340,13 @@ div.site-title > h4 {
     width: 80%;
     padding-left: 5%;
     margin: 0;
+    color: rgba(0, 0, 255, 0.874);
 }
 
-div.site-title > h4 > a {
+/* div.site-title > h4 > a {
     color: rgba(0, 0, 255, 0.874);
     text-decoration: none;
-}
+} */
 
 div.site-title > a > img {
     padding-right: 5%;
@@ -334,7 +359,7 @@ div.site-description {
     max-width: 100%;
     height: 20%;
     padding: 0 5%;
-    font-size: 1rem;
+    font-size: 0.8rem;
     margin-top: 0;
 }
 
@@ -470,7 +495,49 @@ div.contacts-icon > span {
     font-size: 1.1rem;
 }
 
+div.letter {
+    width: 100%;
+    min-height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button#download {
+    height: 50px;
+    width: 250px;
+    border-radius: 10px;
+    background-color: transparent;
+    border-color: rgb(0, 128, 255);
+}
+
+button#download > a {
+    width: 100%;
+    height: 100%;
+    display: inline-block;
+    text-decoration: none;
+    color: rgb(0, 128, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+button#download:hover  {
+    background-color: rgb(0, 128, 255);
+}
+
+button#download:hover > a {
+    color: white;
+}
+
 /* Responsive section projects */
+@media (max-width: 1480px) {
+    div.site-description {
+        font-size: 0.68rem;
+    }
+}
+
 @media (max-width: 992px) {
     
     #left-button {
@@ -485,9 +552,9 @@ div.contacts-icon > span {
         flex: 0 0 calc(50% - 20px);
     }
     
-    div.site-description {
-        font-size: 0.90rem;
-    }
+    /* div.site-description {
+        font-size: 0.8rem;
+    } */
 }
 
 @media (max-width: 576px) {
@@ -660,7 +727,7 @@ body.dark, ul.dark {
     background-color: RGB(15, 17, 19); 
 }
 
-ul > li.dark:hover:not(:last-child), button.dark:hover {
+ul > li:hover:not(:last-child) > a.dark, button.dark:hover {
     background-color: RGB(255, 128, 36);
 } 
 
@@ -718,4 +785,20 @@ header.dark > h1.animation {
     50% {border-color: RGB(255, 128, 36)} 
 }  
 
- 
+div#dark > button#download {
+    border: 2px solid rgb(255, 128, 36);
+    background-color: transparent;
+}
+
+div#dark > button#download > a {
+    color:rgb(255, 128, 36);
+}
+
+div#dark > button#download:hover > a {
+    color: white;
+}
+
+div#dark > button#download:hover { 
+    background-color: rgb(255, 128, 36);
+    
+}
